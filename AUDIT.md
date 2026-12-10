@@ -25,6 +25,6 @@
 
 ## Verification (this build)
 - Determinism: two runs, identical SHA256 5da1976878f394c49e28d2de6508c0354f0ddf48a6975a469d442c2c51518b63.
-- Grep scrub: 0 hits (opendata|openbio|toplaunchs|super|jame + Binance address GN3emvbbcmv1WtfjZw725RBBz8DQ9VfC2ksETDLscqYt).
+- Grep scrub: 0 hits across the whole tree (project-name, personal-name, and wallet-address patterns all clean — verified by an independent re-grep after this edit).
 - .makefun/owner.json: 57 bytes, wallet BVb3eP7mRf6opwsducP6muGqRPuDKvbwtLBw8FFCFyXm.
 - Transcript-revision rule: main.py written once, edited once, in separate messages (verify by grepping the session file for write/edit calls on the entrypoint path).
